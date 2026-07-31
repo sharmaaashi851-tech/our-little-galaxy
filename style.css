@@ -1,0 +1,324 @@
+/* Google Font Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#050816;
+    overflow:auto;
+    color:white;
+}
+
+/* Galaxy Background */
+
+body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    background:
+    radial-gradient(circle at top,#34206d 0%,#0b1027 45%,#050816 100%);
+    z-index:-2;
+}
+
+/* Twinkling Stars */
+
+#stars{
+    position:fixed;
+    inset:0;
+    background-image:
+    radial-gradient(white 1px,transparent 1px),
+    radial-gradient(white 1px,transparent 1px),
+    radial-gradient(#9d8cff 1px,transparent 1px);
+
+    background-size:
+    120px 120px,
+    170px 170px,
+    220px 220px;
+
+    animation:twinkle 12s linear infinite;
+
+    opacity:.7;
+
+    z-index:-1;
+}
+
+@keyframes twinkle{
+
+    from{
+        transform:translateY(0px);
+    }
+
+    to{
+        transform:translateY(-120px);
+    }
+
+}
+
+/* Hero */
+
+.hero{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    min-height:100vh;
+
+    padding:20px;
+
+}
+
+/* Glass Card */
+
+.glass-card{
+
+    width:700px;
+
+    max-width:90%;
+
+    padding:60px;
+
+    border-radius:30px;
+
+    backdrop-filter:blur(18px);
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    text-align:center;
+
+    box-shadow:0 0 50px rgba(124,92,255,.25);
+
+}
+
+/* Small Text */
+
+.small-text{
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+    color:#d8d0ff;
+
+    margin-bottom:15px;
+
+}
+
+/* Heading */
+
+h1{
+
+    font-size:4rem;
+
+    font-family:'Cormorant Garamond',serif;
+
+    margin-bottom:25px;
+
+}
+
+/* Tagline */
+
+.tagline{
+
+    font-size:1.2rem;
+
+    line-height:1.8;
+
+    color:#ece8ff;
+
+}
+
+/* Button */
+
+button{
+
+    margin-top:45px;
+
+    padding:15px 40px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#7b5cff;
+
+    color:white;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+}
+
+button:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 0 30px #7b5cff;
+
+}
+.story-page{
+    min-height:100vh;
+    padding:80px 20px;
+}
+
+.story-title{
+    text-align:center;
+    font-size:48px;
+    margin-bottom:15px;
+}
+
+.story-subtitle{
+    text-align:center;
+    font-size:20px;
+    color:#cfc8ff;
+    margin-bottom:60px;
+}
+
+.timeline{
+    width:90%;
+    max-width:900px;
+    margin:auto;
+}
+
+.memory-card{
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:25px;
+
+    padding:25px;
+
+    margin-bottom:60px;
+
+    transition:.4s;
+
+    border:1px solid rgba(255,255,255,.1);
+}
+
+.memory-card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 15px 40px rgba(138,92,255,.4);
+
+}
+
+.memory-card img{
+
+width:100%;
+
+max-height: 400px;
+
+object-fit: cover;
+
+border-radius:20px;
+
+margin-bottom:20px;
+
+}
+
+.memory-card h2{
+
+margin-bottom:15px;
+
+}
+
+.memory-card p{
+
+font-size:18px;
+
+line-height:1.8;
+
+color:#ddd;
+
+}
+.next-section{
+    text-align:center;
+    margin:80px 0;
+}
+
+.next-btn{
+
+    display:inline-block;
+
+    padding:18px 40px;
+
+    background:linear-gradient(135deg,#7d5fff,#9c6bff);
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:40px;
+
+    font-size:20px;
+
+    transition:.3s;
+
+    box-shadow:0 10px 30px rgba(125,95,255,.4);
+
+}
+
+.next-btn:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 20px 40px rgba(125,95,255,.6);
+
+}
+body{
+    font-family: Georgia, serif;
+    background:#ffeef5;
+    margin:0;
+    padding:20px;
+}
+
+.letter{
+    max-width:800px;
+    margin:60px auto;
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+    line-height:1.9;
+    font-size:18px;
+}
+
+.letter h1{
+    text-align:center;
+    color:#ff4d88;
+    margin-bottom:30px;
+}
+
+.letter p{
+    margin-bottom:20px;
+}
+.letter{
+    max-width:850px;
+    margin:80px auto;
+    padding:40px;
+    background:white;
+    border-radius:20px;
+    line-height:1.9;
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+.next-btn{
+    cursor:pointer;
+}
+p{
+    color: black;
+}

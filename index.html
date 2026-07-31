@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Little Galaxy ✨</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Poppins:wght@300;400;500&family=Caveat:wght@500&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Background -->
+    <div id="stars"></div>
+
+    <!-- Welcome Card -->
+    <section class="hero">
+        
+        <div class="glass-card">
+
+            <p class="small-text">
+                For the brightest star in my galaxy.
+            </p>
+
+            <h1>
+                Our Little Galaxy
+            </h1>
+
+            <p class="tagline">
+                Some friendships are written in the stars.
+                <br>
+                Ours became a galaxy.
+            </p>
+
+            <button class="begin-btn" onclick="playMusic()">
+                Begin
+            </button>
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+    <audio id="bgMusic" loop>
+        <source src="assets/music/songg.mp3" type="audio/mpeg">
+    </audio>
+    <script>
+function playMusic() {
+    const music = document.getElementById("bgMusic");
+
+    music.play().then(() => {
+        // Wait half a second so the music starts
+        setTimeout(() => {
+            window.location.href = "story.html";
+        }, 500);
+    }).catch((err) => {
+        alert("Music failed: " + err);
+    });
+}
+</script>
+
+</body>
+
+</html>
